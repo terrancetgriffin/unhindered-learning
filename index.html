@@ -6,33 +6,61 @@
     <title>Unhindered Learning</title>
 
     <style>
+        /* --- Global Styles --- */
         body {
             margin: 0;
-            font-family: "Inter", Arial, sans-serif;
-            background: #f7f7f9;
-            color: #222;
-            line-height: 1.6;
+            font-family: "Helvetica Neue", "Inter", Arial, sans-serif;
+            background: #f2f1ee; /* soft beige-gray */
+            color: #333;
+            line-height: 1.7;
         }
 
+        /* --- Navigation Bar --- */
+        nav {
+            background: #e6e4df; /* warm light beige */
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            border-bottom: 1px solid #d4d2cd;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #444;
+            font-size: 1rem;
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            transition: background 0.2s ease, color 0.2s ease;
+        }
+
+        nav a:hover {
+            background: #dcd9d3;
+            color: #111;
+        }
+
+        /* --- Header --- */
         header {
-            background: #1a1a1d;
-            color: white;
-            padding: 2.5rem 1.5rem;
             text-align: center;
+            padding: 3rem 1.5rem;
+            background: #faf9f7;
+            border-bottom: 1px solid #e0ded9;
         }
 
         header h1 {
             margin: 0;
-            font-size: 2.8rem;
-            letter-spacing: 1px;
+            font-size: 2.4rem;
+            font-weight: 300; /* softer, less bold */
+            color: #2a2a2a;
         }
 
         header p {
-            margin-top: 0.5rem;
-            font-size: 1.2rem;
-            opacity: 0.85;
+            margin-top: 0.8rem;
+            font-size: 1.15rem;
+            color: #666;
         }
 
+        /* --- Main Content --- */
         main {
             max-width: 900px;
             margin: 2.5rem auto;
@@ -40,49 +68,66 @@
         }
 
         section {
-            background: white;
+            background: #ffffff;
             padding: 2rem;
             margin-bottom: 2rem;
             border-radius: 12px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
         }
 
         h2 {
             margin-top: 0;
-            font-size: 1.8rem;
-            color: #1a1a1d;
+            font-size: 1.6rem;
+            font-weight: 400;
+            color: #2f2f2f;
         }
 
+        ul {
+            padding-left: 1.2rem;
+        }
+
+        /* --- Buttons --- */
         a.button {
             display: inline-block;
             margin-top: 1rem;
-            padding: 0.75rem 1.25rem;
-            background: #1a1a1d;
-            color: white;
+            padding: 0.7rem 1.2rem;
+            background: #cfcac2;
+            color: #222;
             text-decoration: none;
             border-radius: 8px;
             transition: background 0.2s ease;
         }
 
         a.button:hover {
-            background: #333;
+            background: #bfb9b0;
         }
 
+        /* --- Footer --- */
         footer {
             text-align: center;
             padding: 2rem 1rem;
-            color: #555;
+            color: #777;
             font-size: 0.9rem;
         }
     </style>
 </head>
 
 <body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About Us</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <!-- Header -->
     <header>
         <h1>Unhindered Learning</h1>
         <p>Empowering students through accessible, personalized education</p>
     </header>
 
+    <!-- Main Content -->
     <main>
         <section>
             <h2>Our Mission</h2>
@@ -113,8 +158,10 @@
         </section>
     </main>
 
+    <!-- Footer -->
     <footer>
         © 2026 Unhindered Learning — Built with purpose and passion
     </footer>
+
 </body>
 </html>

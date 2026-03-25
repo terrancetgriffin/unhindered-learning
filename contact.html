@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Contact UnhinderEd Learning." />
+  <title>Contact — UnhinderEd Learning</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="index.html">unhinderEd learning</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="main">
+    <section class="page-hero">
+      <h1>Contact</h1>
+      <p class="lede">Send a note and we’ll follow up soon.</p>
+    </section>
+
+    <section class="content">
+      <div class="two-col">
+        <div>
+          <h2>Email</h2>
+          <p>
+            <a class="link" href="mailto:hello@unhindered-learning.com">hello@unhindered-learning.com</a>
+            <span class="muted">(placeholder)</span>
+          </p>
+
+          <h2>Social</h2>
+          <ul class="list">
+            <li><a class="link" href="#">LinkedIn (placeholder)</a></li>
+            <li><a class="link" href="#">Instagram (placeholder)</a></li>
+            <li><a class="link" href="#">YouTube (placeholder)</a></li>
+          </ul>
+        </div>
+
+        <div class="card card-form">
+          <h2>Contact form</h2>
+          <p class="muted">This form is wired for Formspree. Replace the placeholder form ID when ready.</p>
+
+          <form id="contact-form" class="form" method="POST" action="https://formspree.io/f/YOUR_FORMSPREE_FORM_ID">
+            <label>
+              <span>Name</span>
+              <input name="name" type="text" autocomplete="name" required />
+            </label>
+
+            <label>
+              <span>Email</span>
+              <input name="email" type="email" autocomplete="email" required />
+            </label>
+
+            <label>
+              <span>How can we help?</span>
+              <textarea name="message" rows="6" required></textarea>
+            </label>
+
+            <input type="hidden" name="_subject" value="New message — UnhinderEd Learning" />
+
+            <button class="btn" type="submit">Send</button>
+            <p id="form-status" class="muted" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="muted">© <span id="year"></span> UnhinderEd Learning</p>
+      <div class="footer-links" aria-label="Social links">
+        <a href="#" aria-label="LinkedIn (placeholder)">LinkedIn</a>
+        <a href="#" aria-label="Instagram (placeholder)">Instagram</a>
+        <a href="#" aria-label="YouTube (placeholder)">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/script.js" defer></script>
+</body>
+</html>

@@ -1,73 +1,120 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="UnhinderEd Learning — educational consulting, tutoring/coaching, college navigation, and family guidance." />
-  <title>UnhinderEd Learning</title>
-  <link rel="stylesheet" href="assets/styles.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unhindered Learning</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Inter", Arial, sans-serif;
+            background: #f7f7f9;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #1a1a1d;
+            color: white;
+            padding: 2.5rem 1.5rem;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.8rem;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            margin-top: 0.5rem;
+            font-size: 1.2rem;
+            opacity: 0.85;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 2.5rem auto;
+            padding: 0 1.5rem;
+        }
+
+        section {
+            background: white;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+
+        h2 {
+            margin-top: 0;
+            font-size: 1.8rem;
+            color: #1a1a1d;
+        }
+
+        a.button {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.75rem 1.25rem;
+            background: #1a1a1d;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: background 0.2s ease;
+        }
+
+        a.button:hover {
+            background: #333;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 1rem;
+            color: #555;
+            font-size: 0.9rem;
+        }
+    </style>
 </head>
+
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+    <header>
+        <h1>Unhindered Learning</h1>
+        <p>Empowering students through accessible, personalized education</p>
+    </header>
 
-  <header class="site-header">
-    <nav class="nav" aria-label="Primary">
-      <a class="brand" href="index.html">unhinderEd learning</a>
-      <ul class="nav-links">
-        <li><a class="active" href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+    <main>
+        <section>
+            <h2>Our Mission</h2>
+            <p>
+                Unhindered Learning is dedicated to helping students overcome academic challenges
+                by providing clear explanations, structured guidance, and supportive learning tools.
+                We believe education should be accessible, empowering, and tailored to each learner.
+            </p>
+        </section>
 
-  <main id="main" class="main">
-    <section class="hero">
-      <p class="eyebrow">Educational consulting</p>
-      <h1>Clarity, confidence, and support for every step of the academic journey.</h1>
-      <p class="lede">
-        UnhinderEd Learning partners with students and families through academic tutoring/coaching,
-        college navigation, and parent-family guidance sessions—so progress feels steady and goals feel reachable.
-      </p>
-      <div class="cta-row">
-        <a class="btn" href="contact.html">Get in touch</a>
-        <a class="btn btn-ghost" href="about.html">Learn more</a>
-      </div>
-    </section>
+        <section>
+            <h2>What We Offer</h2>
+            <ul>
+                <li>Step-by-step learning support</li>
+                <li>Accessible explanations for complex topics</li>
+                <li>Tools and resources for independent learning</li>
+                <li>Encouragement and guidance for all learners</li>
+            </ul>
+        </section>
 
-    <section class="grid" aria-label="Services">
-      <article class="card">
-        <h2>Academic tutoring & coaching</h2>
-        <p>Skill-building, study strategies, and accountability tailored to how each learner works best.</p>
-      </article>
-      <article class="card">
-        <h2>College navigation</h2>
-        <p>Guidance on planning, timelines, and decisions—reducing stress and keeping options clear.</p>
-      </article>
-      <article class="card">
-        <h2>Parent-family guidance</h2>
-        <p>Supportive sessions to align expectations, strengthen communication, and create sustainable routines.</p>
-      </article>
-    </section>
+        <section>
+            <h2>Get Started</h2>
+            <p>
+                Begin exploring our resources and discover how Unhindered Learning can support your
+                educational journey.
+            </p>
+            <a href="#" class="button">Explore Resources</a>
+        </section>
+    </main>
 
-    <section class="banner" aria-label="Call to action">
-      <h2>Ready to start?</h2>
-      <p>Share a little about what you’re looking for and we’ll respond with next steps.</p>
-      <a class="btn" href="contact.html">Contact UnhinderEd</a>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <p class="muted">© <span id="year"></span> UnhinderEd Learning</p>
-      <div class="footer-links" aria-label="Social links">
-        <a href="#" aria-label="LinkedIn (placeholder)">LinkedIn</a>
-        <a href="#" aria-label="Instagram (placeholder)">Instagram</a>
-        <a href="#" aria-label="YouTube (placeholder)">YouTube</a>
-      </div>
-    </div>
-  </footer>
-
-  <script src="assets/script.js" defer></script>
+    <footer>
+        © 2026 Unhindered Learning — Built with purpose and passion
+    </footer>
 </body>
 </html>
